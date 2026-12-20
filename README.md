@@ -22,7 +22,7 @@ Me interesan la arquitectura limpia (hexagonal, DDD), las APIs bien diseñadas y
 ### 🚀 En qué estoy trabajando
 
 - **Equipo de agentes con Claude Code**: PO, arquitecto, desarrolladores, QA, auditor y documentador trabajando como un equipo de desarrollo. [Ver repo →](https://github.com/ejctecco/claude-equipo-agentes)
-- **ERP modular**: Spring Boot 4 + Java 25, arquitectura hexagonal, PostgreSQL, MongoDB y Redis. [Ver repo →](https://github.com/Tecco2020/erp-spring-boot-java21)
+- **ERP modular**: Spring Boot 4 + Java 25, arquitectura hexagonal, PostgreSQL, MongoDB y Redis.
 - **Agenda online**: backend en Spring Boot para gestionar turnos.
 
 ### 📫 Contacto
